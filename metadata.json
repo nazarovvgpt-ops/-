@@ -1,0 +1,6 @@
+{
+  "name": "Камкомбанк — Валютный калькулятор",
+  "description": "A sleek, minimalist standalone currency exchange calculator and operator terminal with local transaction logging, rule reference matrices, and cash drawer balance tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
